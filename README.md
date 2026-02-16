@@ -1,6 +1,8 @@
 # loancalculator
 
 A new Flutter project.
+<img width="488" height="875" alt="Screenshot 2026-02-16 080807" src="https://github.com/user-attachments/assets/2a88a980-2db0-4539-b10b-c2453e07f511" />
+<img width="887" height="871" alt="Screenshot 2026-02-16 080732" src="https://github.com/user-attachments/assets/eeecfb79-92b8-40b5-a135-d3cce3456ae2" />
 
 ## Getting Started
 
